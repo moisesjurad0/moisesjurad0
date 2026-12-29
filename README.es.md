@@ -4,7 +4,7 @@
 
 # Moises Jurado
 
-**Python Engineer | Backend | DevOps** · Lima, Perú<br>
+**Python Developer · AI Agents · Azure · AWS** · Lima, Perú<br>
 De la idea a la operación, de punta a punta: backends en Python, infraestructura como código y los pipelines que los despliegan.
 
 [Portafolio](https://moisesjurad0.github.io) · [CV](https://moisesjurad0.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/moisesjurad0/)
