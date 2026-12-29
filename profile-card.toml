@@ -1,7 +1,7 @@
 # Real configuration used to draw the example cards in this folder.
 user = "moisesjurad0"
 name = "Moises Jurado"
-role = "Python Engineer | Backend | DevOps"
+role = "Python Developer · AI Agents · Azure · AWS"
 
 # The profile repository itself only holds the README, so it is not a project.
 exclude = ["moisesjurad0"]
